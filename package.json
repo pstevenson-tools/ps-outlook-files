@@ -1,0 +1,41 @@
+{
+  "name": "ps-outlook-files",
+  "version": "1.0.0",
+  "description": "Opens winmail.dat and Outlook .msg files in the browser: the message, the people and every attachment. Writes .eml, too.",
+  "keywords": [
+    "outlook",
+    "msg",
+    "winmail-dat",
+    "tnef",
+    "eml",
+    "email-parser",
+    "msg-to-eml",
+    "attachments",
+    "javascript"
+  ],
+  "homepage": "https://app.p-stevenson.com/dev-tools/outlook-msg-opener/",
+  "bugs": "https://github.com/pstevenson-tools/ps-outlook-files/issues",
+  "license": "MIT",
+  "author": "Peter Stevenson (https://app.p-stevenson.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pstevenson-tools/ps-outlook-files.git"
+  },
+  "main": "dist/ps-outlook-files.js",
+  "module": "dist/ps-outlook-files.mjs",
+  "types": "dist/ps-outlook-files.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/ps-outlook-files.d.ts",
+      "import": "./dist/ps-outlook-files.mjs",
+      "default": "./dist/ps-outlook-files.js"
+    },
+    "./dist/*": "./dist/*"
+  },
+  "unpkg": "dist/ps-outlook-files.min.js",
+  "jsdelivr": "dist/ps-outlook-files.min.js",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ]
+}

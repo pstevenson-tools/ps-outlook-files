@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open a winmail.dat or .msg | ps-outlook-files</title>
+<link rel="stylesheet" href="style.css">
+<script src="print.js"></script>
+</head>
+<body>
+<main>
+<h1>Open a winmail.dat or .msg</h1>
+<p><a href="index.html">All examples</a></p>
+<label>Pick a winmail.dat or .msg <input type="file" id="file" accept=".dat,.msg"></label>
+<script src="../dist/ps-outlook-files.min.js"></script>
+<script>
+document.querySelector('#file').onchange = async (e) => {
+  const data = new Uint8Array(await e.target.files[0].arrayBuffer());
+  const isWinmail = data[0] === 0x78 && data[1] === 0x9f;
+  const mail = isWinmail ? PSOutlook.readWinmail(data) : PSOutlook.readMsg(data);
+
+  console.log('Subject: ' + mail.subject);
+  console.log('From: ' + mail.from.name + ' ' + mail.from.email);
+  for (const f of mail.files) console.log('Attached: ' + f.name + ' (' + f.data.length + ' bytes)');
+};
+</script>
+</main>
+</body>
+</html>
