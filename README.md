@@ -2,7 +2,9 @@
 
 **Opens the two files only Outlook likes, `winmail.dat` and `.msg`**, right in the browser. You get the message, the people and every attachment, and you can turn it into an `.eml` that nearly every mail app reads.
 
-[Try it without code](https://app.p-stevenson.com/dev-tools/outlook-msg-opener/) · [Download](https://app.p-stevenson.com/dev-tools/outlook-msg-opener/#download) · [Examples](examples) · [Functions](#functions)
+**▶ [Use it live in your browser](https://app.p-stevenson.com/dev-tools/outlook-msg-opener/)** on app.p-stevenson.com. No sign-up, and nothing to install.
+
+[Download](https://app.p-stevenson.com/dev-tools/outlook-msg-opener/#download) · [Examples](examples) · [Functions](#functions)
 
 [![The Outlook message opener on my website, ready for a file](screenshots/tool.jpg)](https://app.p-stevenson.com/dev-tools/outlook-msg-opener/)
 
